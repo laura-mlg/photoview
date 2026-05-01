@@ -27,6 +27,7 @@ exclude_patterns = [
   "**/templates/**",
   "**/testdata/**",
   "**/vendor/**",
+  "**/graphql/generated.go",
 ]
 
 test_patterns = [
